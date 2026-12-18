@@ -45,7 +45,7 @@ proxies:
   type: trojan
   password: UX82473651
   sni: glad-mallard.otter826.click
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
   server: 159.13.55.48
   port: 20000
